@@ -17,6 +17,7 @@ a record of daily leetcode problems solved/reviewed/revised
 | [0494-target-sum](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/0518-coin-change-ii) |
 | [0860-lemonade-change](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/0860-lemonade-change) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Backtracking
 |  |
 | ------- |
@@ -137,6 +138,7 @@ a record of daily leetcode problems solved/reviewed/revised
 | ------- |
 | [0392-is-subsequence](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/0455-assign-cookies) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Math
 |  |
 | ------- |
@@ -157,12 +159,22 @@ a record of daily leetcode problems solved/reviewed/revised
 | [0055-jump-game](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/0860-lemonade-change) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Sorting
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/0455-assign-cookies) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Quicksort
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/0455-assign-cookies) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Prefix Sum
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/shegsnya/leetcode_solved_7aug/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 <!---LeetCode Topics End-->
